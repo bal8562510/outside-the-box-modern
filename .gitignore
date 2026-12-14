@@ -8,3 +8,8 @@ data/
 *.pth
 *.pkl
 *.h5
+ignoreotherdatasets_and_nn_part2.py
+ignoreotherdatasets_and_nn.py
+ignoreresults_generalisation_final.csv
+ignoreresults_generalisation_quick_test.csv
+ignoreresults_generalisation3_final.csv
